@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Room Booking System</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/white.min.css" id="theme">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="fullscreen-btn" onclick="toggleFullScreen()">⛶ Full Screen</button>
+
+    <div class="reveal">
+        <div class="slides">
+
+            <section>
+                <h1>Meeting Room Booking System</h1>
+                <p class="subtitle">ระบบจองห้องประชุมออนไลน์สำหรับองค์กร</p>
+                
+                <div class="team-container">
+                    <p style="font-size: 1.1em; color: var(--main-color); margin-bottom: 10px !important;"><strong>Team: One Night Miracle</strong></p>
+                    <div style="display: flex; justify-content: space-between; gap: 30px; text-align: left;">
+                        <div>
+                            <p><strong>PO:</strong> นายเบญจศรายุทธ น้อยอุบล</p>
+                            <p><strong>SM:</strong> นายอติโรจน์ กุหลั่น</p>
+                        </div>
+                        <div>
+                            <p><strong>Dev:</strong> นายชนสรณ์ บุตรถา</p>
+                            <p><strong>Dev:</strong> นายธาวิน ทิพคุณ</p>
+                        </div>
+                    </div>
+                    <div class="advisor-box">
+                        <p>เสนอ: อาจารย์ สัญญา อุทธโยรา | RMUTL</p>
+                    </div>
+                </div>
+                <p style="font-size: 0.6em; margin-top: 20px; color: #999;">Final Project Defense</p>
+            </section>
+
+            <section>
+                <h2>The Pain (Before)</h2>
+                <div class="highlight-box">
+                    <ul>
+                        <li class="fragment" style="margin-bottom:10px;">❌ <strong>Duplicate Bookings:</strong> การจองซ้ำซ้อน ระบบไม่อัปเดต</li>
+                        <li class="fragment" style="margin-bottom:10px;">❌ <strong>Wasted Time:</strong> เสียเวลาเดินหาห้องว่าง</li>
+                        <li class="fragment">❌ <strong>Lack of Data:</strong> ขาดข้อมูลตัดสินใจ</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>The Gain (After Sprint 3+)</h2>
+                <div class="flex-container">
+                    <div class="flex-item fragment">
+                        <strong class="text-green">Accuracy</strong>
+                        <p>ป้องกันการจองทับซ้อน 100%</p>
+                    </div>
+                    <div class="flex-item fragment">
+                        <strong class="text-green">Efficiency</strong>
+                        <p>ลดเวลาด้วยระบบ Auto-Cancel</p>
+                    </div>
+                    <div class="flex-item fragment">
+                        <strong class="text-green">Insight</strong>
+                        <p>Dashboard เพื่อการวางแผน</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Scrum Framework</h2>
+                <div class="highlight-box" style="width: 85%;">
+                    <div style="display: flex; align-items: flex-start; margin-bottom: 15px;" class="fragment">
+                        <div style="font-size: 1.8em; margin-right: 15px; line-height: 1;">👑</div>
+                        <div>
+                            <strong>Product Owner (PO)</strong>
+                            <p style="margin:0;">กำหนด Vision และจัดลำดับความสำคัญ (Prioritize)</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: flex-start; margin-bottom: 15px;" class="fragment">
+                        <div style="font-size: 1.8em; margin-right: 15px; line-height: 1;">🛡️</div>
+                        <div>
+                            <strong>Scrum Master (SM)</strong>
+                            <p style="margin:0;">ขจัดอุปสรรค (Remove Impediments) และดูแล Flow</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: flex-start;" class="fragment">
+                        <div style="font-size: 1.8em; margin-right: 15px; line-height: 1;">💻</div>
+                        <div>
+                            <strong>Developer Team</strong>
+                            <p style="margin:0;">รับผิดชอบ Technical Implementation (Code, Test)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h3>กระบวนการค้นหาและจอง</h3>
+                <div class="img-container">
+                    <img src="Screenshot 2026-01-26 160720.png" alt="Booking Flow" class="flow-image">
+                </div>
+                <div class="desc-box fragment">
+                    <ul>
+                        <li><strong>Flexible Search:</strong> เลือก "ค้นหาด่วน" (Quick) หรือ "ขั้นสูง" (Advanced)</li>
+                        <li><strong>Real-time Logic:</strong> เช็คห้องว่างทันที ป้องกัน Race Condition</li>
+                        <li><strong>Completion:</strong> บันทึกข้อมูลและส่งอีเมลยืนยัน</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h3>การแจ้งเตือนและเช็คอิน</h3>
+                <div class="img-container">
+                    <img src="Screenshot 2026-01-26 160730.png" alt="Check-in Flow" class="flow-image">
+                </div>
+                <div class="desc-box fragment">
+                    <ul>
+                        <li><strong>Notification:</strong> แจ้งเตือนเมื่อใกล้ถึงเวลา</li>
+                        <li><strong>Check-in:</strong> ต้องยืนยันตัวตนภายใน 15 นาที</li>
+                        <li><strong>Action:</strong> <span class="text-green">Check-in = ใช้งาน</span> | <span class="text-red">No Show = ยกเลิก</span></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>User Personas</h2>
+                <div class="flex-container">
+                    <div class="flex-item" style="border-top: 4px solid #3498db;">
+                        <strong>👩 Maya (รีบ)</strong>
+                        <p><em>"ขอห้องว่างเดี๋ยวนี้"</em></p>
+                        <p style="font-size:0.9em; background:#f0f0f0; padding:2px 5px;">Need: Instant Search</p>
+                    </div>
+                    <div class="flex-item" style="border-top: 4px solid #e67e22;">
+                        <strong>👨 David (หัวหน้า)</strong>
+                        <p><em>"จองล่วงหน้า ของครบ"</em></p>
+                        <p style="font-size:0.9em; background:#f0f0f0; padding:2px 5px;">Need: Advanced Filter</p>
+                    </div>
+                    <div class="flex-item" style="border-top: 4px solid #9b59b6;">
+                        <strong>👩‍💻 Sarah (Admin)</strong>
+                        <p><em>"ขอภาพรวมระบบ"</em></p>
+                        <p style="font-size:0.9em; background:#f0f0f0; padding:2px 5px;">Need: Dashboard</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Sprint 1: The Walking Skeleton</h2>
+                <div class="highlight-box">
+                    <div class="timeline-step fragment">
+                        <strong>Backend Setup:</strong> วางโครงสร้าง DB และ API
+                    </div>
+                    <div class="timeline-step fragment">
+                        <strong>US-12 (Admin):</strong> จัดการข้อมูลห้อง (CRUD)
+                    </div>
+                    <div class="timeline-step fragment">
+                        <strong>US-01 (User):</strong> "ค้นหาด่วน" (Instant Search)
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Sprint 2: Intelligent Booking</h2>
+                <div class="flex-container">
+                    <div class="flex-item fragment">
+                        <strong>1. Booking Logic</strong>
+                        <hr>
+                        <p>รองรับเงื่อนไข:</p>
+                        <ul>
+                            <li>Booking for Now</li>
+                            <li>Advanced Booking</li>
+                        </ul>
+                    </div>
+                    <div class="flex-item fragment">
+                        <strong>2. Email Notification</strong>
+                        <hr>
+                        <p>ส่งเมลยืนยันทันที สร้างความมั่นใจ</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Sprint 3: Reliability</h2>
+                <div style="background: #fff3e0; padding: 10px; border-radius: 6px; border-left: 4px solid #ff9800; margin-bottom: 15px; font-weight: bold; font-size: 0.8em;">
+                    Concept: เปลี่ยนจาก 'การจองสิทธิ์' เป็น 'การใช้สิทธิ์'
+                </div>
+                <div class="flex-container">
+                    <div class="flex-item fragment" style="border-top: 4px solid #27ae60;">
+                        <strong class="text-green">1. Check-in System</strong>
+                        <p>ยืนยันตัวตนก่อนใช้งาน</p>
+                    </div>
+                    <div class="flex-item fragment" style="border-top: 4px solid #c0392b;">
+                        <strong class="text-red">2. Auto-Cancel</strong>
+                        <p>จัดการ Ghost Booking คืนห้องว่าง</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>System Validation</h2>
+                <div class="flex-container">
+                    <div class="flex-item fragment">
+                        <strong class="text-red">Case 1: No-Show</strong>
+                        <p style="font-size:0.8em;">(ไม่มาเช็คอินใน 15 นาที)</p>
+                        <div style="background:#ffebee; padding:8px; border-radius:4px; margin-top:5px;">
+                            Result: <span class="text-green">PASS</span> (Auto-Cancel)
+                        </div>
+                    </div>
+                    <div class="flex-item fragment">
+                        <strong class="text-green">Case 2: Full Loop</strong>
+                        <p style="font-size:0.8em;">(จอง -> เมล -> เช็คอิน)</p>
+                        <div style="background:#e8f5e9; padding:8px; border-radius:4px; margin-top:5px;">
+                            Result: <span class="text-green">PASS</span> (Occupied)
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Core Engagement Loop</h2>
+                <div class="core-loop-box">
+                    <p>🔍 ค้นหา (Find) &nbsp;➡&nbsp; 📅 จอง (Book)</p>
+                    <div style="font-size: 1.2em; line-height: 0.5;">⬇</div>
+                    <p>🔔 แจ้งเตือน (Notify) &nbsp;➡&nbsp; 📍 เช็คอิน</p>
+                    <div style="font-size: 1.2em; line-height: 0.5;">⬇</div>
+                    <p>✅ ใช้งาน (Use) &nbsp;➡&nbsp; ⚙️ จัดการ</p>
+                </div>
+            </section>
+
+            <section>
+                <h1>Q & A</h1>
+                <p>ขอบคุณครับ</p>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof Reveal !== 'undefined') {
+                Reveal.initialize({
+                    controls: true,
+                    progress: true,
+                    center: true,
+                    hash: true,
+                    width: 1000,
+                    height: 900, 
+                    margin: 0.05,
+                    minScale: 0.2,
+                    maxScale: 2.0,
+                    transition: 'slide'
+                });
+            } else {
+                alert("Error loading Reveal.js");
+            }
+        });
+
+        function toggleFullScreen() {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen().catch(err => {
+                    console.log(`Error: ${err.message}`);
+                });
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                }
+            }
+        }
+    </script>
+</body>
+</html>
