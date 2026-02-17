@@ -1,167 +1,370 @@
-/* --- ตั้งค่าพื้นฐาน --- */
+/* --- Global Styles --- */
 :root { 
     --main-color: #2a5599; 
-    --accent-color: #e67e22; 
+    --accent-color: #e67e22;
+    --success-color: #27ae60;
+    --danger-color: #c0392b;
+    --light-bg: #f8fbff;
+    --shadow-sm: 0 2px 12px rgba(42, 85, 153, 0.1);
+    --shadow-md: 0 8px 24px rgba(42, 85, 153, 0.15);
+    --shadow-lg: 0 12px 40px rgba(42, 85, 153, 0.2);
+    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
+body { 
+    background: linear-gradient(135deg, #f5f7fa 0%, #fdfdfd 50%, #f0f8ff 100%);
+    background-attachment: fixed;
+}
+.reveal { font-family: 'Prompt', sans-serif !important; background: transparent; }
+.reveal section { 
+    padding: 35px 0 !important;
+    height: auto !important;
+}
+.reveal section h2 { margin-bottom: 15px !important; }
 
-body { background: #fdfdfd; }
-.reveal { font-family: 'Prompt', sans-serif !important; }
-
-/* พื้นหลังลายจุดจางๆ */
+/* Background Pattern */
 .reveal::before {
     content: "";
-    position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
     background-image: radial-gradient(#ccc 1px, transparent 1px);
     background-size: 20px 20px;
-    opacity: 0.2;
-    z-index: -1;
+    opacity: 0.2; z-index: -1;
 }
 
-/* --- ปรับขนาดตัวอักษรให้เล็กลง (Compact Mode) --- */
+/* --- Typography --- */
 .reveal h1 { 
-    color: var(--main-color); 
-    font-weight: 700; 
-    font-size: 1.6em !important; 
-    margin-bottom: 10px !important; 
-    line-height: 1.2 !important; 
-    text-transform: none !important; 
+    color: var(--main-color); font-weight: 700; font-size: 1.8em !important; 
+    margin-bottom: 15px !important; line-height: 1.2 !important; 
+    text-transform: none !important; letter-spacing: -0.5px;
+    background: linear-gradient(135deg, var(--main-color) 0%, #1a4d8f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
-
 .reveal h2 { 
-    color: var(--main-color); 
-    font-size: 1.3em !important; 
-    text-transform: none !important; 
-    margin-bottom: 20px !important;
-    border-bottom: 2px solid var(--accent-color);
-    display: inline-block;
-    padding-bottom: 5px;
+    color: var(--main-color); font-size: 1.4em !important; 
+    text-transform: none !important; margin-bottom: 25px !important; 
+    border-bottom: 3px solid var(--accent-color); 
+    display: inline-block; padding-bottom: 8px; 
+    font-weight: 700; letter-spacing: -0.3px;
+    transition: var(--transition);
+    position: relative;
 }
-
+.reveal h2::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--accent-color);
+    transition: width 0.6s ease;
+}
 .reveal h3 { 
-    color: var(--main-color);
-    font-size: 1.1em !important; 
-    margin-bottom: 15px !important; 
-    text-transform: none !important; 
+    color: var(--main-color); font-size: 1.15em !important; 
+    margin-bottom: 15px !important; text-transform: none !important; 
+    font-weight: 600;
 }
-
-.reveal p, .reveal li { 
-    font-size: 0.75em !important; 
-    line-height: 1.5 !important; 
-    color: #444; 
-}
-
+.reveal p, .reveal li { font-size: 0.8em !important; line-height: 1.6 !important; color: #333; }
 .subtitle { 
-    font-size: 0.9em !important; 
-    color: var(--accent-color) !important; 
-    margin-bottom: 30px !important;
+    font-size: 1em !important; color: var(--accent-color) !important; 
+    margin-bottom: 15px !important; font-weight: 500;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
-/* --- กล่องจัดระเบียบ --- */
+/* --- Containers --- */
 .team-container { 
-    font-size: 0.65em !important; 
-    margin-top: 15px; 
-    color: #333; 
-    background: rgba(240, 244, 248, 0.9); 
-    padding: 15px 30px; 
-    border-radius: 10px; 
-    display: inline-block; 
-    min-width: 50%;
-    border: 1px solid #dae1e7;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    font-size: 0.7em !important; margin-top: 15px; color: #333; 
+    background: linear-gradient(135deg, rgba(240, 244, 248, 0.98) 0%, rgba(255, 255, 255, 0.98) 100%);
+    padding: 15px 25px; border-radius: 12px; display: inline-block; min-width: 55%;
+    border: 2px solid #d1e0f0; box-shadow: var(--shadow-md);
+    backdrop-filter: blur(10px);
+    transition: var(--transition);
 }
-.team-container p { margin: 5px 0 !important; }
+.team-container:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+.team-container p { margin: 6px 0 !important; }
 .advisor-box { 
-    margin-top: 10px; 
-    border-top: 1px dashed #bbb; 
-    padding-top: 8px; 
-    color: #666;
+    margin-top: 12px; border-top: 2px dashed #b0c4de; padding-top: 10px; 
+    color: #555; font-style: italic; font-size: 0.9em;
+    opacity: 0.85;
 }
 
 .highlight-box { 
-    background-color: #fff; 
-    border-left: 5px solid var(--main-color); 
-    padding: 15px; 
-    margin: 15px auto; 
-    text-align: left; 
-    border-radius: 4px; 
-    width: 85%; 
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(240, 244, 248, 0.98) 100%);
+    border-left: 6px solid var(--main-color); 
+    padding: 15px 20px; margin: 15px auto; text-align: left; 
+    border-radius: 8px; width: 85%; box-shadow: var(--shadow-md);
+    backdrop-filter: blur(10px);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+.highlight-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+.highlight-box:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateX(2px);
+}
+.highlight-box:hover::before {
+    left: 100%;
+}
+.highlight-box p {
+    margin: 5px 0 !important;
+    font-size: 0.75em !important;
 }
 
-/* Flexbox */
 .flex-container { 
-    display: flex; 
-    justify-content: center; 
-    gap: 20px; 
-    margin-top: 20px; 
-    align-items: stretch; 
+    display: flex; justify-content: center; gap: 15px; 
+    margin-top: 15px; align-items: stretch; 
 }
 .flex-item { 
-    flex: 1; 
-    padding: 20px; 
-    background: #fff; 
-    box-shadow: 0 4px 8px rgba(0,0,0,0.08); 
-    border-radius: 8px; 
-    font-size: 0.75em; 
-    text-align: left; 
+    flex: 1; padding: 25px; 
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 251, 255, 0.98) 100%);
+    box-shadow: var(--shadow-md); 
+    border-radius: 12px; font-size: 0.75em; text-align: left;
+    border-top: 4px solid var(--accent-color);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+.flex-item::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(230, 126, 34, 0.05) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.flex-item:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px) scale(1.02);
+}
+.flex-item:hover::before {
+    opacity: 1;
+}
+.flex-item hr {
+    border: none;
+    border-top: 1px solid rgba(42, 85, 153, 0.1);
+    margin: 8px 0;
+}
+.flex-item:hover hr {
+    border-top-color: var(--accent-color);
 }
 
-/* --- รูปภาพ (บังคับความสูงให้พอดี) --- */
+/* --- Image Handling --- */
 .img-container {
-    background: white;
-    padding: 5px;
-    display: inline-block;
-    margin-bottom: 10px;
-    border-radius: 6px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(240, 244, 248, 0.98) 100%);
+    padding: 10px; display: inline-block; 
+    margin: 15px auto; border-radius: 12px; 
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(42, 85, 153, 0.1);
+    transition: var(--transition);
 }
-
-.flow-image {
-    max-height: 45vh; 
-    width: auto;
-    display: block;
-    margin: 0 auto;
+.img-container:hover {
+    box-shadow: var(--shadow-lg);
+    transform: scale(1.01);
+}
+.flow-image { 
+    max-height: 45vh; width: auto; display: block; 
+    margin: 0 auto; border-radius: 8px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.05));
 }
 
 .desc-box {
-    font-size: 0.65em;
-    background: #f8fbff;
-    padding: 10px 20px;
-    border-radius: 6px;
-    width: 85%;
-    margin: 0 auto;
-    text-align: left;
-    border: 1px solid #dbeafe;
+    font-size: 0.7em; 
+    background: linear-gradient(135deg, rgba(248, 251, 255, 0.98) 0%, rgba(240, 244, 248, 0.98) 100%);
+    padding: 12px 18px; border-radius: 8px; width: 85%; margin: 0 auto; 
+    text-align: left; border: 2px solid #d1e0f0;
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(10px);
+    transition: var(--transition);
 }
-.desc-box ul { margin-left: 20px; margin-bottom: 0; }
-.desc-box li { margin-bottom: 4px; }
+.desc-box:hover {
+    border-color: var(--accent-color);
+    box-shadow: var(--shadow-md);
+}
+.desc-box ul { margin-left: 18px; margin-bottom: 0; margin-top: 5px; }
+.desc-box li { 
+    margin-bottom: 4px;
+    transition: var(--transition);
+}
+.desc-box li:hover {
+    color: var(--main-color);
+    transform: translateX(4px);
+}
+
+.small-text { font-size: 0.7em !important; }
 
 /* --- Utility --- */
-.text-green { color: #27ae60; font-weight: bold; }
-.text-red { color: #c0392b; font-weight: bold; }
+.text-green { 
+    color: var(--success-color); font-weight: 700;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.text-red { 
+    color: var(--danger-color); font-weight: 700;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
 .timeline-step { 
-    margin-bottom: 10px; 
-    padding-left: 10px; 
-    border-left: 3px solid var(--accent-color); 
+    margin-bottom: 12px; padding-left: 12px; 
+    border-left: 4px solid var(--accent-color);
+    background: rgba(230, 126, 34, 0.08);
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: var(--transition);
+}
+.timeline-step:hover {
+    background: rgba(230, 126, 34, 0.12);
+    border-left-color: var(--main-color);
+    transform: translateX(4px);
+}
+.timeline-step p {
+    margin: 4px 0 !important;
+    font-size: 0.75em !important;
+}
+.timeline-step strong {
+    font-size: 0.95em !important;
+}
+.tag-box { 
+    font-size:0.9em !important; 
+    background: linear-gradient(135deg, #ffe6cc 0%, #ffd699 100%);
+    padding: 4px 10px; border-radius: 20px; 
+    display: inline-block; 
+    font-weight: 500;
 }
 .core-loop-box { 
-    background: #eef;
-    padding: 20px; 
-    border-radius: 10px; 
-    display: inline-block; 
-    width: 70%; 
-    font-weight: 600; 
-    color: var(--main-color); 
+    background: linear-gradient(135deg, rgba(232, 240, 255, 0.98) 0%, rgba(240, 232, 255, 0.98) 100%);
+    padding: 25px; border-radius: 12px; display: inline-block; 
+    width: 70%; font-weight: 600; color: var(--main-color);
+    box-shadow: var(--shadow-md);
+    border: 2px solid #d1e0f0;
+    transition: var(--transition);
+    position: relative;
+}
+.core-loop-box:hover {
+    box-shadow: var(--shadow-lg);
+    transform: scale(1.02);
+}
+.core-loop-box p {
+    margin: 6px 0 !important;
+    transition: var(--transition);
+}
+.core-loop-box:hover p {
+    color: var(--accent-color);
 }
 
 /* --- Button --- */
 #fullscreen-btn { 
-    position: fixed; top: 15px; right: 15px; z-index: 1000; 
-    background-color: var(--main-color); color: white; border: none; 
-    padding: 8px 16px; border-radius: 30px; cursor: pointer; 
-    font-family: 'Prompt', sans-serif; font-size: 12px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+    position: fixed; top: 20px; right: 20px; z-index: 1000; 
+    background: linear-gradient(135deg, var(--main-color) 0%, #1a4d8f 100%);
+    color: white; border: none; 
+    padding: 10px 20px; border-radius: 30px; cursor: pointer; 
+    font-family: 'Prompt', sans-serif; font-size: 13px; font-weight: 600;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 6px;
 }
-#fullscreen-btn:hover { background-color: #1a3a6c; }
+#fullscreen-btn:hover { 
+    background: linear-gradient(135deg, #1a4d8f 0%, #0d2847 100%);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px) scale(1.05);
+}
+#fullscreen-btn:active {
+    transform: translateY(0) scale(0.98);
+}
 .reveal .controls { color: var(--main-color) !important; }
+
+/* --- Section Styling --- */
+.reveal section {
+    padding: 40px 0;
+}
+.reveal section > section {
+    padding: 30px 0;
+}
+
+/* --- Fragment Animation --- */
+.reveal .fragment {
+    opacity: 0;
+    transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.reveal .fragment.visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+.reveal .fragment.fade-in,
+.reveal .fragment.active {
+    opacity: 1;
+    transform: translateZ(0);
+}
+
+/* --- List Improvements --- */
+.reveal ul, .reveal ol {
+    width: 100%;
+}
+.reveal li {
+    margin-bottom: 8px;
+    transition: var(--transition);
+}
+.reveal li:hover {
+    color: var(--main-color);
+    transform: translateX(4px);
+}
+
+/* --- Border and Accent Elements --- */
+.border-green { 
+    border-top: 5px solid var(--success-color); 
+    padding-top: 15px;
+    background: rgba(39, 174, 96, 0.02);
+    transition: var(--transition);
+}
+.border-green:hover {
+    background: rgba(39, 174, 96, 0.05);
+    border-top-color: var(--main-color);
+}
+.border-red { 
+    border-top: 5px solid var(--danger-color); 
+    padding-top: 15px;
+    background: rgba(192, 57, 43, 0.02);
+    transition: var(--transition);
+}
+.border-red:hover {
+    background: rgba(192, 57, 43, 0.05);
+    border-top-color: var(--main-color);
+}
+.Reveal.initialize({
+    controls: true,
+    progress: true,
+    center: true,
+    hash: true,
+    slideNumber: true,
+
+    // --- แก้ไขตรงนี้ (ปรับเป็น Full HD 16:9) ---
+    width: 1920,
+    height: 1080,
+
+    // ปรับ margin ให้น้อยลง เพื่อให้ใช้พื้นที่ได้คุ้มค่า
+    margin: 0.05, 
+    
+    // ปรับ Scale เพื่อให้ยืดหยุ่นกับจอเล็ก/ใหญ่
+    minScale: 0.1,
+    maxScale: 4.0,
+    // ---------------------------------------
+
+    transition: 'slide',
+    transitionSpeed: 'default',
+});

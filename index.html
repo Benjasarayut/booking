@@ -3,12 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meeting Room Booking System</title>
+    <title>Meeting Room Booking System - Final Defense</title>
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/white.min.css" id="theme">
     
-    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -22,198 +22,259 @@
             <section>
                 <h1>Meeting Room Booking System</h1>
                 <p class="subtitle">ระบบจองห้องประชุมออนไลน์สำหรับองค์กร</p>
+                <p class="small-text" style="color:#7f8c8d; margin-bottom: 10px;">Final Defense & System Showcase</p>
                 
                 <div class="team-container">
-                    <p style="font-size: 1.1em; color: var(--main-color); margin-bottom: 10px !important;"><strong>Team: One Night Miracle</strong></p>
-                    <div style="display: flex; justify-content: space-between; gap: 30px; text-align: left;">
+                    <p style="color: var(--main-color); font-size: 1.2em !important; margin-bottom: 15px !important;"><strong>Team: One Night Miracle</strong></p>
+                    <div style="display: flex; justify-content: space-between; gap: 40px; text-align: left;">
                         <div>
                             <p><strong>PO:</strong> นายเบญจศรายุทธ น้อยอุบล</p>
                             <p><strong>SM:</strong> นายอติโรจน์ กุหลั่น</p>
                         </div>
                         <div>
-                            <p><strong>Dev:</strong> นายชนสรณ์ บุตรถา</p>
-                            <p><strong>Dev:</strong> นายธาวิน ทิพคุณ</p>
+                            <p><strong>Devs:</strong> นายชนสรณ์ บุตรถา</p>
+                            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;นายธาวิน ทิพคุณ</p>
                         </div>
                     </div>
                     <div class="advisor-box">
-                        <p>เสนอ: อาจารย์ สัญญา อุทธโยรา | RMUTL</p>
+                        <p>เสนอ: อาจารย์ สัญญา อุทธโยรา | มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา (RMUTL)</p>
                     </div>
                 </div>
-                <p style="font-size: 0.6em; margin-top: 20px; color: #999;">Final Project Defense</p>
+
+                <aside class="notes">
+                    สวัสดีครับ วันนี้กลุ่ม One Night Miracle ขอเสนอระบบจองห้องประชุมออนไลน์
+                    ทีมงานประกอบด้วย Product Owner, Scrum Master และ Developer Team ครบถ้วนครับ
+                </aside>
             </section>
 
             <section>
-                <h2>The Pain (Before)</h2>
-                <div class="highlight-box">
-                    <ul>
-                        <li class="fragment" style="margin-bottom:10px;">❌ <strong>Duplicate Bookings:</strong> การจองซ้ำซ้อน ระบบไม่อัปเดต</li>
-                        <li class="fragment" style="margin-bottom:10px;">❌ <strong>Wasted Time:</strong> เสียเวลาเดินหาห้องว่าง</li>
-                        <li class="fragment">❌ <strong>Lack of Data:</strong> ขาดข้อมูลตัดสินใจ</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section>
-                <h2>The Gain (After Sprint 3+)</h2>
+                <h2>From Pain to Gain</h2>
+                <p class="small-text">จากวิกฤตการจองซ้ำซ้อน... สู่ระบบ Real-time ที่แม่นยำ</p>
+                
                 <div class="flex-container">
                     <div class="flex-item fragment">
-                        <strong class="text-green">Accuracy</strong>
-                        <p>ป้องกันการจองทับซ้อน 100%</p>
+                        <strong class="text-red" style="font-size: 1em;">The Pain (Before)</strong>
+                        <hr style="margin: 5px 0;">
+                        <ul style="margin-top:8px; font-size:0.85em;">
+                            <li style="margin-bottom: 6px;">❌  จองซ้ำซ้อน</li>
+                            <li style="margin-bottom: 6px;">❌  สูญเสียเวลา</li>
+                            <li style="margin-bottom: 0;">❌  ขาดข้อมูล</li>
+                        </ul>
                     </div>
+                    
                     <div class="flex-item fragment">
-                        <strong class="text-green">Efficiency</strong>
-                        <p>ลดเวลาด้วยระบบ Auto-Cancel</p>
-                    </div>
-                    <div class="flex-item fragment">
-                        <strong class="text-green">Insight</strong>
-                        <p>Dashboard เพื่อการวางแผน</p>
+                        <strong class="text-green" style="font-size: 1em;">The Gain (After)</strong>
+                        <hr style="margin: 5px 0;">
+                        <ul style="margin-top:8px; font-size:0.85em;">
+                            <li style="margin-bottom: 6px;">✅  ป้องกัน 100%</li>
+                            <li style="margin-bottom: 6px;">✅  ลดเวลา</li>
+                            <li style="margin-bottom: 0;">✅  มีสถิติ</li>
+                        </ul>
                     </div>
                 </div>
             </section>
 
             <section>
                 <h2>Scrum Framework</h2>
-                <div class="highlight-box" style="width: 85%;">
-                    <div style="display: flex; align-items: flex-start; margin-bottom: 15px;" class="fragment">
-                        <div style="font-size: 1.8em; margin-right: 15px; line-height: 1;">👑</div>
-                        <div>
-                            <strong>Product Owner (PO)</strong>
-                            <p style="margin:0;">กำหนด Vision และจัดลำดับความสำคัญ (Prioritize)</p>
-                        </div>
+                <p class="small-text">ขับเคลื่อนโครงการด้วยมาตรฐาน Agile</p>
+                <div class="highlight-box" style="padding: 10px 15px;">
+                    <div class="timeline-step">
+                        <strong>👑 Product Owner:</strong>
+                        <p>กำหนด Vision และจัดลำดับความสำคัญ</p>
                     </div>
-                    <div style="display: flex; align-items: flex-start; margin-bottom: 15px;" class="fragment">
-                        <div style="font-size: 1.8em; margin-right: 15px; line-height: 1;">🛡️</div>
-                        <div>
-                            <strong>Scrum Master (SM)</strong>
-                            <p style="margin:0;">ขจัดอุปสรรค (Remove Impediments) และดูแล Flow</p>
-                        </div>
+                    <div class="timeline-step">
+                        <strong>🛡️ Scrum Master:</strong>
+                        <p>ขจัดอุปสรรค และดูแลกระบวนการทีม</p>
                     </div>
-                    <div style="display: flex; align-items: flex-start;" class="fragment">
-                        <div style="font-size: 1.8em; margin-right: 15px; line-height: 1;">💻</div>
-                        <div>
-                            <strong>Developer Team</strong>
-                            <p style="margin:0;">รับผิดชอบ Technical Implementation (Code, Test)</p>
-                        </div>
+                    <div class="timeline-step">
+                        <strong>💻 Developer Team:</strong>
+                        <p>รับผิดชอบ Technical Implementation</p>
                     </div>
                 </div>
             </section>
 
             <section>
-                <h3>กระบวนการค้นหาและจอง</h3>
-                <div class="img-container">
-                    <img src="Screenshot 2026-01-26 160720.png" alt="Booking Flow" class="flow-image">
+                <h2>User Personas</h2>
+                <p class="small-text">ทำความเข้าใจผู้ใช้งาน 3 กลุ่มหลัก</p>
+                
+                <div class="flex-container" style="align-items: stretch; gap: 20px;">
+                    
+                    <div class="flex-item" style="border-top: 5px solid #3498db;">
+                        <strong style="font-size: 1.3em; color: #3498db;">👩 Maya</strong>
+                        <p style="margin:3px 0; font-size: 0.9em; font-weight:bold;">พนักงานทั่วไป (ต้องการความเร็ว)</p>
+                        <hr style="margin: 5px 0;">
+                        <p style="margin-bottom: 5px; font-size: 0.85em;"><strong>Goal:</strong> หาห้องว่าง ตอนนี้เลย</p>
+                        <p style="margin-bottom: 8px; font-size: 0.85em;"><strong>Pain:</strong> เสียเวลาเดินหาห้อง</p>
+                        <div style="background:#f0f8ff; padding:8px; border-radius:4px; margin-top:5px;">
+                            <strong style="font-size: 0.9em;">Need:</strong>
+                            <ul style="margin: 3px 0; padding-left: 15px; font-size: 0.9em;">
+                                <li>Quick Search</li>
+                                <li>Mobile-friendly</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex-item" style="border-top: 5px solid #e67e22;">
+                        <strong style="font-size: 1.3em; color: #e67e22;">👨 David</strong>
+                        <p style="margin:3px 0; font-size: 0.9em; font-weight:bold;">หัวหน้าทีม (จองล่วงหน้า)</p>
+                        <hr style="margin: 5px 0;">
+                        <p style="margin-bottom: 5px; font-size: 0.85em;"><strong>Goal:</strong> จองห้องพร้อมอุปกรณ์ครบ</p>
+                        <p style="margin-bottom: 8px; font-size: 0.85em;"><strong>Pain:</strong> ไม่รู้ห้องมีอุปกรณ์อะไร</p>
+                        <div style="background:#fff8e1; padding:8px; border-radius:4px; margin-top:5px;">
+                            <strong style="font-size: 0.9em;">Need:</strong>
+                            <ul style="margin: 3px 0; padding-left: 15px; font-size: 0.9em;">
+                                <li>Advanced Filter</li>
+                                <li>Equipment Info</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex-item" style="border-top: 5px solid #9b59b6;">
+                        <strong style="font-size: 1.3em; color: #9b59b6;">👩‍💻 Sarah</strong>
+                        <p style="margin:3px 0; font-size: 0.9em; font-weight:bold;">Admin (ผู้ดูแล)</p>
+                        <hr style="margin: 5px 0;">
+                        <p style="margin-bottom: 5px; font-size: 0.85em;"><strong>Goal:</strong> Dashboard ภาพรวม</p>
+                        <p style="margin-bottom: 8px; font-size: 0.85em;"><strong>Pain:</strong> รวบรวมข้อมูลด้วยมือ</p>
+                        <div style="background:#f3e5f5; padding:8px; border-radius:4px; margin-top:5px;">
+                            <strong style="font-size: 0.9em;">Need:</strong>
+                            <ul style="margin: 3px 0; padding-left: 15px; font-size: 0.9em;">
+                                <li>Analytics</li>
+                                <li>Reports</li>
+                            </ul>
+                        </div>
+                    </div>
+
                 </div>
-                <div class="desc-box fragment">
+            </section>
+
+            <section>
+                <h3>Booking Flow</h3>
+                <div class="img-container">
+                    <img src="Screenshot 2026-01-26 160720.png" alt="Booking Flow" class="flow-image" style="max-height: 55vh !important; width: auto;">
+                </div>
+                <div class="desc-box fragment" style="margin-top: 20px;">
                     <ul>
-                        <li><strong>Flexible Search:</strong> เลือก "ค้นหาด่วน" (Quick) หรือ "ขั้นสูง" (Advanced)</li>
-                        <li><strong>Real-time Logic:</strong> เช็คห้องว่างทันที ป้องกัน Race Condition</li>
-                        <li><strong>Completion:</strong> บันทึกข้อมูลและส่งอีเมลยืนยัน</li>
+                        <li><strong>Search:</strong> ค้นหาด่วนหรือขั้นสูง</li>
+                        <li><strong>Check:</strong> ตรวจสอบ Real-time</li>
+                        <li><strong>Save:</strong> บันทึกและส่งอีเมล</li>
                     </ul>
                 </div>
             </section>
 
             <section>
-                <h3>การแจ้งเตือนและเช็คอิน</h3>
+                <h3>Notification & Check-in Flow</h3>
                 <div class="img-container">
-                    <img src="Screenshot 2026-01-26 160730.png" alt="Check-in Flow" class="flow-image">
+                    <img src="Screenshot 2026-01-26 160730.png" alt="Check-in Flow" class="flow-image" style="max-height: 55vh !important; width: auto;">
                 </div>
-                <div class="desc-box fragment">
+                <div class="desc-box fragment" style="margin-top: 20px;">
                     <ul>
-                        <li><strong>Notification:</strong> แจ้งเตือนเมื่อใกล้ถึงเวลา</li>
-                        <li><strong>Check-in:</strong> ต้องยืนยันตัวตนภายใน 15 นาที</li>
+                        <li><strong>Notify:</strong> ส่งแจ้งเตือนเมื่อใกล้เวลา</li>
+                        <li><strong>Validate:</strong> ต้อง Check-in ภายในเวลา</li>
                         <li><strong>Action:</strong> <span class="text-green">Check-in = ใช้งาน</span> | <span class="text-red">No Show = ยกเลิก</span></li>
                     </ul>
                 </div>
             </section>
 
             <section>
-                <h2>User Personas</h2>
-                <div class="flex-container">
-                    <div class="flex-item" style="border-top: 4px solid #3498db;">
-                        <strong>👩 Maya (รีบ)</strong>
-                        <p><em>"ขอห้องว่างเดี๋ยวนี้"</em></p>
-                        <p style="font-size:0.9em; background:#f0f0f0; padding:2px 5px;">Need: Instant Search</p>
+                <h2>System Logic & Integrity</h2>
+                <p>กลไกป้องกันความผิดพลาดของข้อมูล</p>
+                <div style="width: 85%; margin: 20px auto;">
+                    <div class="highlight-box fragment" style="background:#e3f2fd; border-left-color:#2196f3; margin-bottom: 15px;">
+                        <strong>1. Availability Check:</strong><br>
+                        ตรวจสอบสถานะห้องว่างแบบ Real-time ก่อนบันทึกข้อมูลเสมอ
                     </div>
-                    <div class="flex-item" style="border-top: 4px solid #e67e22;">
-                        <strong>👨 David (หัวหน้า)</strong>
-                        <p><em>"จองล่วงหน้า ของครบ"</em></p>
-                        <p style="font-size:0.9em; background:#f0f0f0; padding:2px 5px;">Need: Advanced Filter</p>
+                    <div class="highlight-box fragment" style="background:#e3f2fd; border-left-color:#2196f3; margin-bottom: 15px;">
+                        <strong>2. Concurrency Lock:</strong><br>
+                        ล็อคคิวชั่วคราวเพื่อป้องกัน Race Condition (กรณีแย่งกันกดจองในเสี้ยววินาทีเดียวกัน)
                     </div>
-                    <div class="flex-item" style="border-top: 4px solid #9b59b6;">
-                        <strong>👩‍💻 Sarah (Admin)</strong>
-                        <p><em>"ขอภาพรวมระบบ"</em></p>
-                        <p style="font-size:0.9em; background:#f0f0f0; padding:2px 5px;">Need: Dashboard</p>
+                    <div class="highlight-box fragment" style="background:#e8f5e9; border-left-color:#4caf50;">
+                        <strong>3. Database Commit:</strong><br>
+                        บันทึกข้อมูลลงฐานข้อมูลเมื่อตรวจสอบผ่านทุกเงื่อนไขเท่านั้น
                     </div>
                 </div>
             </section>
 
             <section>
                 <h2>Sprint 1: The Walking Skeleton</h2>
+                <p>เป้าหมาย: สร้างโครงสร้างพื้นฐานและฟังก์ชันหลัก</p>
                 <div class="highlight-box">
                     <div class="timeline-step fragment">
-                        <strong>Backend Setup:</strong> วางโครงสร้าง DB และ API
+                        <strong>Backend Setup & DB:</strong>
+                        <p>วาง Schema ฐานข้อมูลและ API Initialization</p>
                     </div>
                     <div class="timeline-step fragment">
-                        <strong>US-12 (Admin):</strong> จัดการข้อมูลห้อง (CRUD)
+                        <strong>US-12 (Admin):</strong>
+                        <p>ผู้ดูแลระบบสามารถจัดการข้อมูลห้องประชุม (เพิ่ม/ลบ/แก้ไข)</p>
                     </div>
                     <div class="timeline-step fragment">
-                        <strong>US-01 (User):</strong> "ค้นหาด่วน" (Instant Search)
+                        <strong>US-01 (User):</strong>
+                        <p>ฟังก์ชัน "ค้นหาด่วน" (Instant Search) เพื่อแก้ปัญหาเร่งด่วนของ Maya</p>
                     </div>
                 </div>
             </section>
 
             <section>
                 <h2>Sprint 2: Intelligent Booking</h2>
+                <p>Persona Adaptation: ปรับตัวตามพฤติกรรมผู้ใช้</p>
                 <div class="flex-container">
                     <div class="flex-item fragment">
-                        <strong>1. Booking Logic</strong>
+                        <strong>1. Booking Logic (US-02)</strong>
                         <hr>
-                        <p>รองรับเงื่อนไข:</p>
-                        <ul>
-                            <li>Booking for Now</li>
-                            <li>Advanced Booking</li>
+                        <p>รองรับเงื่อนไขการจองที่ซับซ้อน:</p>
+                        <ul class="small-text">
+                            <li><strong>Maya:</strong> Booking for Now (จองด่วนใช้งานทันที)</li>
+                            <li><strong>David:</strong> Advanced Booking (ระบุวันเวลา/อุปกรณ์ล่วงหน้า)</li>
                         </ul>
                     </div>
                     <div class="flex-item fragment">
-                        <strong>2. Email Notification</strong>
+                        <strong>2. Automated Notification (US-09)</strong>
                         <hr>
-                        <p>ส่งเมลยืนยันทันที สร้างความมั่นใจ</p>
+                        <p>ระบบแจ้งเตือนอัตโนมัติ:</p>
+                        <ul class="small-text">
+                            <li>ส่งอีเมลยืนยันทันที (Booking Confirmation)</li>
+                            <li>ลดความผิดพลาดในการสื่อสาร</li>
+                        </ul>
                     </div>
                 </div>
             </section>
 
             <section>
-                <h2>Sprint 3: Reliability</h2>
-                <div style="background: #fff3e0; padding: 10px; border-radius: 6px; border-left: 4px solid #ff9800; margin-bottom: 15px; font-weight: bold; font-size: 0.8em;">
-                    Concept: เปลี่ยนจาก 'การจองสิทธิ์' เป็น 'การใช้สิทธิ์'
+                <h2>Sprint 3: Reliability & Discipline</h2>
+                <div style="background:#fff3e0; border-left: 6px solid #ff9800; padding: 20px; border-radius: 5px; margin-bottom: 20px;">
+                    <p style="font-weight:bold; font-size:1.1em; color:#d35400;">Concept: เปลี่ยนจาก 'การจองสิทธิ์' เป็น 'การใช้สิทธิ์' (Using Rights)</p>
                 </div>
+                
                 <div class="flex-container">
-                    <div class="flex-item fragment" style="border-top: 4px solid #27ae60;">
-                        <strong class="text-green">1. Check-in System</strong>
-                        <p>ยืนยันตัวตนก่อนใช้งาน</p>
+                    <div class="flex-item fragment" style="border-top: 5px solid #27ae60;">
+                        <strong class="text-green">1. Check-in System (US-10)</strong>
+                        <p>ระบบยืนยันตัวตนก่อนเข้าใช้งานจริง เพื่อยืนยันว่าผู้จองมาใช้งานห้องจริงๆ</p>
                     </div>
-                    <div class="flex-item fragment" style="border-top: 4px solid #c0392b;">
-                        <strong class="text-red">2. Auto-Cancel</strong>
-                        <p>จัดการ Ghost Booking คืนห้องว่าง</p>
+                    <div class="flex-item fragment" style="border-top: 5px solid #c0392b;">
+                        <strong class="text-red">2. Auto-Cancellation</strong>
+                        <p>กลไกจัดการ <strong>Ghost Booking</strong> (จองแต่ไม่มา) โดยระบบจะยกเลิกและคืนห้องว่างให้ผู้อื่นอัตโนมัติ</p>
                     </div>
                 </div>
             </section>
 
             <section>
-                <h2>System Validation</h2>
+                <h2>Testing & Validation</h2>
+                <p class="small-text">ผลการทดสอบการใช้งานจริง</p>
+                
                 <div class="flex-container">
                     <div class="flex-item fragment">
-                        <strong class="text-red">Case 1: No-Show</strong>
-                        <p style="font-size:0.8em;">(ไม่มาเช็คอินใน 15 นาที)</p>
-                        <div style="background:#ffebee; padding:8px; border-radius:4px; margin-top:5px;">
-                            Result: <span class="text-green">PASS</span> (Auto-Cancel)
+                        <strong class="text-red">Test Case 1: No-Show</strong>
+                        <p style="font-size: 0.9em; margin: 5px 0;">จองแล้วปล่อยเกิน 15 นาที</p>
+                        <div style="background:#ffebee; padding:8px; border-radius:4px; margin-top:8px; font-size: 0.9em;">
+                            <strong>Result: <span class="text-green">PASS ✓</span></strong><br>
+                            Auto-Cancel ทำงาน
                         </div>
                     </div>
                     <div class="flex-item fragment">
-                        <strong class="text-green">Case 2: Full Loop</strong>
-                        <p style="font-size:0.8em;">(จอง -> เมล -> เช็คอิน)</p>
-                        <div style="background:#e8f5e9; padding:8px; border-radius:4px; margin-top:5px;">
-                            Result: <span class="text-green">PASS</span> (Occupied)
+                        <strong class="text-green">Test Case 2: Full Loop</strong>
+                        <p style="font-size: 0.9em; margin: 5px 0;">จอง → Check-in → ใช้งาน</p>
+                        <div style="background:#e8f5e9; padding:8px; border-radius:4px; margin-top:8px; font-size: 0.9em;">
+                            <strong>Result: <span class="text-green">PASS ✓</span></strong><br>
+                            สถานะถูกต้อง
                         </div>
                     </div>
                 </div>
@@ -221,18 +282,20 @@
 
             <section>
                 <h2>Core Engagement Loop</h2>
+                <p class="small-text">วงจรการมีส่วนร่วมที่ยั่งยืน</p>
                 <div class="core-loop-box">
-                    <p>🔍 ค้นหา (Find) &nbsp;➡&nbsp; 📅 จอง (Book)</p>
-                    <div style="font-size: 1.2em; line-height: 0.5;">⬇</div>
-                    <p>🔔 แจ้งเตือน (Notify) &nbsp;➡&nbsp; 📍 เช็คอิน</p>
-                    <div style="font-size: 1.2em; line-height: 0.5;">⬇</div>
-                    <p>✅ ใช้งาน (Use) &nbsp;➡&nbsp; ⚙️ จัดการ</p>
+                    <p>🔍 ค้นหา &nbsp;➡&nbsp; 📅 จอง</p>
+                    <p style="font-size: 0.8em; line-height: 0.3;">⬇</p>
+                    <p>🔔 แจ้งเตือน &nbsp;➡&nbsp; 📍 Check-in</p>
+                    <p style="font-size: 0.8em; line-height: 0.3;">⬇</p>
+                    <p>✅ ใช้งาน &nbsp;➡&nbsp; ⚙️ จัดการ</p>
                 </div>
+                <p style="margin-top:20px; font-size: 0.8em; color: #7f8c8d;"><em>ประสบการณ์ที่ดี = กลับมาใช้อีกครั้ง</em></p>
             </section>
 
             <section>
                 <h1>Q & A</h1>
-                <p>ขอบคุณครับ</p>
+                <p style="margin-top: 60px; font-size: 1.2em;">ขอบคุณครับ</p>
             </section>
 
         </div>
@@ -242,20 +305,28 @@
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             if (typeof Reveal !== 'undefined') {
-                Reveal.initialize({
+               Reveal.initialize({
                     controls: true,
                     progress: true,
                     center: true,
                     hash: true,
-                    width: 1000,
-                    height: 900, 
-                    margin: 0.05,
-                    minScale: 0.2,
-                    maxScale: 2.0,
-                    transition: 'slide'
+                    slideNumber: true,
+
+                    // ตั้งค่าหน้าจอเป็น Full HD (16:9)
+                    width: 1920,
+                    height: 1080,
+                    
+                    // ลด margin เพื่อให้ใช้พื้นที่ได้คุ้มค่า
+                    margin: 0.05, 
+                    
+                    minScale: 0.1,
+                    maxScale: 4.0,
+
+                    transition: 'slide',
+                    transitionSpeed: 'default',
                 });
             } else {
-                alert("Error loading Reveal.js");
+                alert("Error loading Reveal.js library. Please check your internet connection.");
             }
         });
 
